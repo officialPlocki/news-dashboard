@@ -1,6 +1,6 @@
 import NextAuth from 'next-auth';
-import GitHub from 'next-auth/providers/github';
+import Authentik from 'next-auth/providers/authentik';
 
 export const { handlers, signIn, signOut, auth } = NextAuth({
-  providers: [GitHub]
+  providers: [Authentik]
 });
